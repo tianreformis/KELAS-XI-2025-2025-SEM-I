@@ -1,0 +1,33 @@
+.box1{
+    background-color: aqua;
+    margin: 50px 400px 10px 5px;  
+}
+.box2 {
+    background-color: crimson;
+    width: 200px;
+    height: 200px;
+    padding : 0px 50px 0px 0px;
+}
+.main-div {
+    margin-top: 10px;
+    background-color: rebeccapurple;
+    width: 500px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.secondary-div {
+    background-color: yellow;
+    width: 450px;
+    height: 140px;
+    display: flex;
+    flex-direction: row;    
+}
+.inner-div{
+    background-color: green;
+    width: 200px;
+    height: 100px;
+    margin: 20px;
+}

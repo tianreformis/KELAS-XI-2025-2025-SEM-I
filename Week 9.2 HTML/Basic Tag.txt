@@ -1,0 +1,42 @@
+Format File HTML (Hypertext Markup Language)
+
+Format standar website, supaya bisa dibaca browser
+
+Tag
+	Double Closing Tag
+	<body>
+	</body>
+	Single Closing Tag
+	<img />
+Atribut
+	<body width="100%"> </body>
+	body, tag
+	width, atribut
+	100%, value
+	semua kodingan yg ditampilkan ada di body
+
+
+Tag Text
+heading 1-6
+h1 - h6
+p paragraph 
+br, breakline (baris baru)
+u, underline
+i, italic,
+b, strong bold
+
+
+Eileen
+Elaine
+Jeni
+Kevin
+Davin
+Wista
+Anabella
+Marcelinno
+Veren
+Mulya
+Alfanno
+Chiara
+Griffin
+Meldvin

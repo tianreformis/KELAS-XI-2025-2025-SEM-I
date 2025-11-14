@@ -1,0 +1,12 @@
+Mengendalikan Perangkat Keras dengan menggunakan perangkat lunak (Microcontrolling)
+
+Instruksi : 
+1. Check didalam komputer, Aplikasi CodeVision
+2. Kalau ada silahkan dibuka.
+3. Kalau tidak ada download dan install terlebih dahulu 
+4. Link Download 
+https://www.hpinfotech.ro/cvavr-download.html
+(Pilih Versi Evaluation)
+
+
+abc12345

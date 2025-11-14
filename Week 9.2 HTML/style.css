@@ -1,0 +1,15 @@
+body {
+    background-color: bisque;
+    font-family: Poppins, sans-serif;
+}
+h1 {
+ font-size: 2vw; 
+ /* 2viewport-width 0.2  */
+}
+.normalParagraph {
+    font-family: "Times New Roman", serif;
+    background-color: yellow;
+}
+.codeParagraph {
+    font-family: "Fira Code", monospace;
+}

@@ -1,0 +1,22 @@
+.container{
+    width: 600px;
+    height: 600px;
+    background-color: lightblue;
+    margin: 50px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+}
+.box{
+    width: 240px;
+    height: 500px;
+    background-color: coral;
+    margin: 20px;    
+}
+.inner-box{
+    width: 150px;
+    height: 100px;
+    background-color: yellow;
+    margin: 20px;
+    padding: 20px;
+}
